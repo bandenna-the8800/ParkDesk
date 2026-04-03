@@ -1,6 +1,6 @@
 # Parking Software
 
-[![Live Production](https://img.shields.io/badge/Live-Production-brightgreen)](https://parkdesk.app)
+[![Website](https://img.shields.io/badge/Live-Production-brightgreen)](https://digitalexplorers.github.io/ParkDesk/)
 
 Open-source monorepo for managing parking operations: tenants, spots, reservations, billing, and reporting. The stack is a **GraphQL API** (Node.js, Express, Apollo, Prisma, PostgreSQL) and a **React** SPA (Vite, TypeScript, shadcn/ui).
 
